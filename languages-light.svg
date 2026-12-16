@@ -10,10 +10,10 @@
   </style>
   <rect width="100%" height="100%" rx="8" fill="var(--surface)"/>
   <text x="24" y="32" class="title">Linguagens mais usadas</text>
-  <text x="24" y="54" class="subtitle">93 repositórios · 57,2 MB de código</text>
+  <text x="24" y="54" class="subtitle">93 repositórios · 57,3 MB de código</text>
 
   <g>
-    <title>TypeScript: 40,6 MB · 71,0% · 50 repositórios</title>
+    <title>TypeScript: 40,7 MB · 71,0% · 50 repositórios</title>
     <rect x="0" y="84" width="480" height="28" fill="transparent"/>
     <text x="24" y="98" class="label">TypeScript</text>
     <path d="M120,91 H396 A4,4 0 0 1 400,95 V101 A4,4 0 0 1 396,105 H120 Z" class="bar"/>
@@ -23,56 +23,56 @@
     <title>Python: 6,9 MB · 12,1% · 11 repositórios</title>
     <rect x="0" y="112" width="480" height="28" fill="transparent"/>
     <text x="24" y="126" class="label">Python</text>
-    <path d="M120,119 H163.6543742636432 A4,4 0 0 1 167.6543742636432,123 V129 A4,4 0 0 1 163.6543742636432,133 H120 Z" class="bar"/>
-    <text x="175.6543742636432" y="126" class="value">12,1%</text>
+    <path d="M120,119 H163.55505052096464 A4,4 0 0 1 167.55505052096464,123 V129 A4,4 0 0 1 163.55505052096464,133 H120 Z" class="bar"/>
+    <text x="175.55505052096464" y="126" class="value">12,1%</text>
   </g>
   <g>
     <title>JavaScript: 5,0 MB · 8,8% · 70 repositórios</title>
     <rect x="0" y="140" width="480" height="28" fill="transparent"/>
     <text x="24" y="154" class="label">JavaScript</text>
-    <path d="M120,147 H150.73755602232143 A4,4 0 0 1 154.73755602232143,151 V157 A4,4 0 0 1 150.73755602232143,161 H120 Z" class="bar"/>
-    <text x="162.73755602232143" y="154" class="value">8,8%</text>
+    <path d="M120,147 H150.66515418872365 A4,4 0 0 1 154.66515418872365,151 V157 A4,4 0 0 1 150.66515418872365,161 H120 Z" class="bar"/>
+    <text x="162.66515418872365" y="154" class="value">8,8%</text>
   </g>
   <g>
     <title>CSS: 1,2 MB · 2,0% · 61 repositórios</title>
     <rect x="0" y="168" width="480" height="28" fill="transparent"/>
     <text x="24" y="182" class="label">CSS</text>
-    <path d="M120,175 H123.99082723910027 A4,4 0 0 1 127.99082723910027,179 V185 A4,4 0 0 1 123.99082723910027,189 H120 Z" class="bar"/>
-    <text x="135.99082723910027" y="182" class="value">2,0%</text>
+    <path d="M120,175 H123.9948310541131 A4,4 0 0 1 127.9948310541131,179 V185 A4,4 0 0 1 123.9948310541131,189 H120 Z" class="bar"/>
+    <text x="135.9948310541131" y="182" class="value">2,0%</text>
   </g>
   <g>
     <title>Swift: 1,1 MB · 1,9% · 2 repositórios</title>
     <rect x="0" y="196" width="480" height="28" fill="transparent"/>
     <text x="24" y="210" class="label">Swift</text>
-    <path d="M120,203 H123.37932300235569 A4,4 0 0 1 127.37932300235569,207 V213 A4,4 0 0 1 123.37932300235569,217 H120 Z" class="bar"/>
-    <text x="135.3793230023557" y="210" class="value">1,9%</text>
+    <path d="M120,203 H123.36394263087135 A4,4 0 0 1 127.36394263087135,207 V213 A4,4 0 0 1 123.36394263087135,217 H120 Z" class="bar"/>
+    <text x="135.36394263087135" y="210" class="value">1,9%</text>
   </g>
   <g>
     <title>HTML: 987,5 KB · 1,7% · 47 repositórios</title>
     <rect x="0" y="224" width="480" height="28" fill="transparent"/>
     <text x="24" y="238" class="label">HTML</text>
-    <path d="M120,231 H122.65198831959678 A4,4 0 0 1 126.65198831959678,235 V241 A4,4 0 0 1 122.65198831959678,245 H120 Z" class="bar"/>
-    <text x="134.6519883195968" y="238" class="value">1,7%</text>
+    <path d="M120,231 H122.6381238971515 A4,4 0 0 1 126.6381238971515,235 V241 A4,4 0 0 1 122.6381238971515,245 H120 Z" class="bar"/>
+    <text x="134.6381238971515" y="238" class="value">1,7%</text>
   </g>
   <g>
     <title>MQL5: 489,9 KB · 0,8% · 1 repositório</title>
     <rect x="0" y="252" width="480" height="28" fill="transparent"/>
     <text x="24" y="266" class="label">MQL5</text>
-    <path d="M120,259 H120 A3.3002927994747897,3.3002927994747897 0 0 1 123.30029279947479,262.3002927994748 V269.6997072005252 A3.3002927994747897,3.3002927994747897 0 0 1 120,273 H120 Z" class="bar"/>
-    <text x="131.3002927994748" y="266" class="value">0,8%</text>
+    <path d="M120,259 H120 A3.293414156373414,3.293414156373414 0 0 1 123.29341415637342,262.2934141563734 V269.7065858436266 A3.293414156373414,3.293414156373414 0 0 1 120,273 H120 Z" class="bar"/>
+    <text x="131.29341415637342" y="266" class="value">0,8%</text>
   </g>
   <g>
-    <title>PLpgSQL: 354,5 KB · 0,6% · 9 repositórios</title>
+    <title>PLpgSQL: 355,6 KB · 0,6% · 9 repositórios</title>
     <rect x="0" y="280" width="480" height="28" fill="transparent"/>
     <text x="24" y="294" class="label">PLpgSQL</text>
-    <path d="M120,287 H120 A2.387910953700055,2.387910953700055 0 0 1 122.38791095370006,289.38791095370004 V298.61208904629996 A2.387910953700055,2.387910953700055 0 0 1 120,301 H120 Z" class="bar"/>
-    <text x="130.38791095370004" y="294" class="value">0,6%</text>
+    <path d="M120,287 H120 A2.3900565078564826,2.3900565078564826 0 0 1 122.39005650785649,289.39005650785646 V298.60994349214354 A2.3900565078564826,2.3900565078564826 0 0 1 120,301 H120 Z" class="bar"/>
+    <text x="130.39005650785649" y="294" class="value">0,6%</text>
   </g>
   <g>
     <title>Outras: 661,7 KB · 1,1% · C#, MQL4, Shell, Dockerfile, Rust, PowerShell, C, Makefile, Java, Ruby</title>
     <rect x="0" y="308" width="480" height="28" fill="transparent"/>
     <text x="24" y="322" class="label">Outras</text>
-    <path d="M120,315 H120.45739343342413 A4,4 0 0 1 124.45739343342413,319 V325 A4,4 0 0 1 120.45739343342413,329 H120 Z" class="bar"/>
-    <text x="132.45739343342413" y="322" class="value">1,1%</text>
+    <path d="M120,315 H120.44810310057979 A4,4 0 0 1 124.44810310057979,319 V325 A4,4 0 0 1 120.44810310057979,329 H120 Z" class="bar"/>
+    <text x="132.44810310057977" y="322" class="value">1,1%</text>
   </g>
 </svg>
