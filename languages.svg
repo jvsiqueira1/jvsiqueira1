@@ -26,56 +26,56 @@
     <title>Python: 6,9 MB · 12,1% · 11 repositórios</title>
     <rect x="0" y="112" width="480" height="28" fill="transparent"/>
     <text x="24" y="126" class="label">Python</text>
-    <path d="M120,119 H163.64261591525445 A4,4 0 0 1 167.64261591525445,123 V129 A4,4 0 0 1 163.64261591525445,133 H120 Z" class="bar"/>
-    <text x="175.64261591525445" y="126" class="value">12,1%</text>
+    <path d="M120,119 H163.60692647772396 A4,4 0 0 1 167.60692647772396,123 V129 A4,4 0 0 1 163.60692647772396,133 H120 Z" class="bar"/>
+    <text x="175.60692647772396" y="126" class="value">12,1%</text>
   </g>
   <g>
     <title>JavaScript: 5,0 MB · 8,8% · 70 repositórios</title>
     <rect x="0" y="140" width="480" height="28" fill="transparent"/>
     <text x="24" y="154" class="label">JavaScript</text>
-    <path d="M120,147 H150.72898479896165 A4,4 0 0 1 154.72898479896165,151 V157 A4,4 0 0 1 150.72898479896165,161 H120 Z" class="bar"/>
-    <text x="162.72898479896165" y="154" class="value">8,8%</text>
+    <path d="M120,147 H150.70296905843884 A4,4 0 0 1 154.70296905843884,151 V157 A4,4 0 0 1 150.70296905843884,161 H120 Z" class="bar"/>
+    <text x="162.70296905843884" y="154" class="value">8,8%</text>
   </g>
   <g>
     <title>CSS: 1,1 MB · 2,0% · 61 repositórios</title>
     <rect x="0" y="168" width="480" height="28" fill="transparent"/>
     <text x="24" y="182" class="label">CSS</text>
-    <path d="M120,175 H123.92696917417489 A4,4 0 0 1 127.92696917417489,179 V185 A4,4 0 0 1 123.92696917417489,189 H120 Z" class="bar"/>
-    <text x="135.92696917417487" y="182" class="value">2,0%</text>
+    <path d="M120,175 H123.92103102267517 A4,4 0 0 1 127.92103102267517,179 V185 A4,4 0 0 1 123.92103102267517,189 H120 Z" class="bar"/>
+    <text x="135.92103102267515" y="182" class="value">2,0%</text>
   </g>
   <g>
     <title>Swift: 1,1 MB · 1,9% · 2 repositórios</title>
     <rect x="0" y="196" width="480" height="28" fill="transparent"/>
     <text x="24" y="210" class="label">Swift</text>
-    <path d="M120,203 H123.37750221146135 A4,4 0 0 1 127.37750221146135,207 V213 A4,4 0 0 1 123.37750221146135,217 H120 Z" class="bar"/>
-    <text x="135.37750221146135" y="210" class="value">1,9%</text>
+    <path d="M120,203 H123.37197566974551 A4,4 0 0 1 127.37197566974551,207 V213 A4,4 0 0 1 123.37197566974551,217 H120 Z" class="bar"/>
+    <text x="135.3719756697455" y="210" class="value">1,9%</text>
   </g>
   <g>
     <title>HTML: 987,5 KB · 1,7% · 47 repositórios</title>
     <rect x="0" y="224" width="480" height="28" fill="transparent"/>
     <text x="24" y="238" class="label">HTML</text>
-    <path d="M120,231 H122.6503469929117 A4,4 0 0 1 126.6503469929117,235 V241 A4,4 0 0 1 122.6503469929117,245 H120 Z" class="bar"/>
-    <text x="134.6503469929117" y="238" class="value">1,7%</text>
+    <path d="M120,231 H122.64536516857228 A4,4 0 0 1 126.64536516857228,235 V241 A4,4 0 0 1 122.64536516857228,245 H120 Z" class="bar"/>
+    <text x="134.64536516857228" y="238" class="value">1,7%</text>
   </g>
   <g>
     <title>MQL5: 489,9 KB · 0,8% · 1 repositório</title>
     <rect x="0" y="252" width="480" height="28" fill="transparent"/>
     <text x="24" y="266" class="label">MQL5</text>
-    <path d="M120,259 H120 A3.299478477744188,3.299478477744188 0 0 1 123.29947847774419,262.2994784777442 V269.7005215222558 A3.299478477744188,3.299478477744188 0 0 1 120,273 H120 Z" class="bar"/>
-    <text x="131.29947847774417" y="266" class="value">0,8%</text>
+    <path d="M120,259 H120 A3.2970068139038955,3.2970068139038955 0 0 1 123.29700681390389,262.2970068139039 V269.7029931860961 A3.2970068139038955,3.2970068139038955 0 0 1 120,273 H120 Z" class="bar"/>
+    <text x="131.2970068139039" y="266" class="value">0,8%</text>
   </g>
   <g>
     <title>PLpgSQL: 355,6 KB · 0,6% · 9 repositórios</title>
     <rect x="0" y="280" width="480" height="28" fill="transparent"/>
     <text x="24" y="294" class="label">PLpgSQL</text>
-    <path d="M120,287 H120 A2.394457433482524,2.394457433482524 0 0 1 122.39445743348253,289.3944574334825 V298.6055425665175 A2.394457433482524,2.394457433482524 0 0 1 120,301 H120 Z" class="bar"/>
-    <text x="130.39445743348253" y="294" class="value">0,6%</text>
+    <path d="M120,287 H120 A2.3926637276301057,2.3926637276301057 0 0 1 122.39266372763011,289.3926637276301 V298.6073362723699 A2.3926637276301057,2.3926637276301057 0 0 1 120,301 H120 Z" class="bar"/>
+    <text x="130.39266372763012" y="294" class="value">0,6%</text>
   </g>
   <g>
     <title>Outras: 661,7 KB · 1,1% · C#, MQL4, Shell, Dockerfile, Rust, PowerShell, C, Makefile, Java, Ruby</title>
     <rect x="0" y="308" width="480" height="28" fill="transparent"/>
     <text x="24" y="322" class="label">Outras</text>
-    <path d="M120,315 H120.45629360605874 A4,4 0 0 1 124.45629360605874,319 V325 A4,4 0 0 1 120.45629360605874,329 H120 Z" class="bar"/>
-    <text x="132.45629360605875" y="322" class="value">1,1%</text>
+    <path d="M120,315 H120.45295536341158 A4,4 0 0 1 124.45295536341158,319 V325 A4,4 0 0 1 120.45295536341158,329 H120 Z" class="bar"/>
+    <text x="132.45295536341158" y="322" class="value">1,1%</text>
   </g>
 </svg>
